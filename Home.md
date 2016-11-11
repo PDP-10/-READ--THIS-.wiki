@@ -1,1 +1,2 @@
-Welcome to the -READ--THIS- wiki!
+Welcome to the PDP-10 wiki!
+
