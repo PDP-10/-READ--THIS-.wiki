@@ -10,9 +10,6 @@
 - https://github.com/kristopherjohnson/advent  
   Original PDP-10 Fortran source code for Will Crowther's Colossal Cave Adventure game
 
-- https://github.com/KLH10/klh10  
-  Kenneth L. Harrenstien's klh10-2.0a, h, and -aux, plus local patches.
-
 - https://github.com/brouhaha/kx10  
   Stu Grossman's KL10B emulator.
 
