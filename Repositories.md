@@ -44,3 +44,9 @@
 
 - https://github.com/drforbin/decwar  
    Historic DECWAR Fortran IV code which has been modified to run in TOPS-10
+
+- https://github.com/g000001/MacLISP-compat
+   Run Maclisp code in Common Lisp.
+
+- https://github.com/theoremprover-museum/LCF77
+   LCF theorem prover from Edinburgh, written in Maclisp.
