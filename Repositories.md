@@ -28,8 +28,6 @@
 - https://github.com/DigitalMars/Empire-for-PDP-10
   Empire for the PDP-10 in the FORTRAN-10 programming language
 
-- https://github.com/jaseg/pdp-6-frontpanel
-
 - https://github.com/gcsgithub/titan  
   PDP-10 KL emulator in alpha Macro Assembler
 
