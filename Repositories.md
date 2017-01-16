@@ -1,5 +1,5 @@
 - https://github.com/aap/pdp6  
-  A PDP-6 simulator at the logic level
+  A PDP-6 simulator at logic level and synthesizable verilog simulation
 
 - https://github.com/aap/tenth  
   A simple bare-metal forth for the PDP-10
