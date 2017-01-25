@@ -46,5 +46,5 @@
 - https://github.com/theoremprover-museum/LCF77
    LCF theorem prover from Edinburgh, written in Maclisp.
 
-- https://github.com/johnlaird/haunt
+- https://github.com/johnlaird/haunt  
     Haunted House game by John Laird.
