@@ -48,3 +48,9 @@
 
 - https://github.com/johnlaird/haunt  
   Haunted House game by John Laird.
+
+- https://github.com/fsword7/ts10
+  Old PDP-10 emulator by Tim Stark.
+
+- https://github.com/fsword7/mse
+  New PDP-10 emulator by Tim Stark.
